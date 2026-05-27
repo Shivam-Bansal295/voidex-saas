@@ -1,0 +1,6 @@
+{
+  "name": "Voidex SaaS AI Homepage",
+  "description": "A high-fidelity interactive SaaS homepage for Voidex with a hero section, dashboard simulations, feature grids, pricing tables, client testimonials, and an active AI Assistant chatbot powered secure-side by Gemini 3.5 Flash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
